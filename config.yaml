@@ -1,0 +1,10 @@
+route: "Port Townsend -> Coupeville"
+travel_date: "2026-07-19"
+vehicle: "under 22 ft, up to 7 ft 2 in"
+target_times:
+  - "11:45 AM"
+  - "12:30 PM"
+  - "1:15 PM"
+  - "2:00 PM"
+alert_email: "megandmueller@gmail.com"
+booking_url: "https://secureapps.wsdot.wa.gov/Ferries/Reservations/Vehicle/default.aspx"
